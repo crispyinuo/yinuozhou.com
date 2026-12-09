@@ -121,7 +121,7 @@
   const ytFrame = (id, title) =>
     `<iframe class="video" src="https://www.youtube-nocookie.com/embed/${id}?rel=0" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>`;
 
-  function openModal({ media = "", badge = "", kicker = "", title, feat = "", award = "", desc = [], shots = [], skills = [], links = [] }) {
+  function openModal({ media = "", badge = "", kicker = "", title, feat = "", award = "", desc = [], shots = [], shotsTitle = "On the charts", skills = [], links = [] }) {
     $("#modal-media").innerHTML = media;
     $("#modal-badge").innerHTML = badge;
     $("#modal-kicker").innerHTML = kicker;
@@ -131,9 +131,9 @@
     $("#modal-desc").innerHTML = desc.map((d) => `<p>${esc(d)}</p>`).join("");
     // chart screenshots, pinned up like snapshots; each opens full size
     $("#modal-shots").innerHTML = shots.length
-      ? `<p class="shots-title">On the charts</p><div class="shots-row">` + shots.map((s) => `
-        <a class="shot${s.wide ? " wide" : ""}" href="${s.src}" target="_blank" rel="noopener">
-          <img src="${s.src}" alt="App Store chart screenshot: ${esc(s.cap)}" loading="lazy" />
+      ? `<p class="shots-title">${esc(shotsTitle)}</p><div class="shots-row">` + shots.map((s) => `
+        <a class="shot${s.wide ? " wide" : ""}${s.phone ? " phone" : ""}" href="${s.src}" target="_blank" rel="noopener">
+          <img src="${s.src}" alt="${s.phone ? "App screenshot" : "App Store chart screenshot"}: ${esc(s.cap)}" loading="lazy" />
           <span>${esc(s.cap)}</span>
         </a>`).join("") + `</div>`
       : "";
@@ -158,6 +158,7 @@
       award: p.award ? p.award.replace(/^\S+\s/, "") : "",
       desc: p.desc,
       shots: p.shots,
+      shotsTitle: p.shotsTitle,
       skills: p.skills,
       links: p.links,
     });

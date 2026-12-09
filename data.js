@@ -15,7 +15,7 @@ window.PROJECTS = [
     ],
     skills: ["Swift", "SwiftUI", "Foundation Models", "Vision", "CloudKit"],
     desc: [
-      "A cozy little recipe diary for iPhone — a recipe keeper, meal planner and cooking diary in one. Solo-built and launched in 7 languages, reaching thousands of downloads within its first month.",
+      "A cozy little recipe diary for iPhone — a recipe keeper, meal planner and cooking diary in one. Solo-built and launched in 7 languages, passing 10,000+ downloads within three months of launch.",
       "Save the dishes you actually cook, plan the week, shop from the list, cook step by step with timers, and write down how each one went.",
       "Recipes can be typed, pasted, saved from a link or scanned from a cookbook page or handwritten card, read and structured privately on device with Apple's Foundation Models and Vision OCR, then synced through private iCloud: no server, no account. Every recipe gets its own photo or one of 110+ hand-drawn covers, and each cook is logged with half-star ratings, notes and photos.",
       "Every feature is free: no account, no ads, no subscription and nothing tracked.",
@@ -45,6 +45,28 @@ window.PROJECTS = [
       { label: "App Store", href: "https://apps.apple.com/app/fur-the-money/id6812616772" },
       { label: "Website", href: "https://crispyinuo.github.io/furthemoney-site/" },
     ],
+  },
+  {
+    side: "a",
+    title: "ManyMe 千面",
+    format: "iOS App · in progress · launching Jan 2027",
+    img: "assets/img/manyme.jpg",
+    badge: { top: "Launching", big: "Jan", small: "2027" },
+    shotsTitle: "A first look",
+    shots: [
+      { src: "assets/img/manyme-become.jpg", cap: "Your selves, on stage", phone: true },
+      { src: "assets/img/manyme-qualities.jpg", cap: "Forge a self", phone: true },
+      { src: "assets/img/manyme-spirit.jpg", cap: "Its spirit animal", phone: true },
+      { src: "assets/img/manyme-story.jpg", cap: "My Story", phone: true },
+    ],
+    skills: ["Swift", "SwiftUI", "SceneKit", "Metal shaders", "Meshy", "SwiftData", "CloudKit", "AVFoundation"],
+    desc: [
+      "A gentle iPhone app for the many selves you live as: the person you're trying to become, and the roles you already play at work, at home and with friends. No scores, no streaks, no guilt. Work in progress, launching January 2027.",
+      "Each self is a soft 3D figure you forge from one to six of 24 qualities (Curious, Calm, Brave and more), whose colors pool and melt through its body. It summons a spirit animal called by those qualities, and you step into a self for the day, then step out with a quiet check-in.",
+      "Each self keeps its own goals, grown bead by bead instead of by percentage, a week of small notes, and journal pages. Meditate as the self you're becoming with a breathing orb in its colors, and watch your feelings glow as an aura around the figure.",
+      "The figure is a Meshy-generated model, cleaned up into USDZ and lit live in SceneKit by a custom Metal shader modifier: up to six pigment-preserving gradients, a soft key light and a luminous rim. Everything is frosted glass, localized into 7 languages and synced end-to-end encrypted through each person's private iCloud: no account, no server.",
+    ],
+    links: [],
   },
   {
     side: "a",

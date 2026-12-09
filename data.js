@@ -7,7 +7,7 @@ window.PROJECTS = [
     title: "Nombook",
     format: "iOS App · on the App Store",
     img: "assets/img/nombook-og.png",
-    badge: { top: "App Store", big: "#13", small: "Food & Drink" },
+    badge: { top: "Downloads", big: "10k+", small: "in 3 months" },
     shots: [
       { src: "assets/img/nombook-rank-kr.jpg", cap: "South Korea · iPad · Food & Drink" },
       { src: "assets/img/nombook-rank-jp.jpg", cap: "Japan · iPad · Food & Drink" },
@@ -51,13 +51,12 @@ window.PROJECTS = [
     title: "ManyMe 千面",
     format: "iOS App · in progress · launching Jan 2027",
     img: "assets/img/manyme.jpg",
-    badge: { top: "Launching", big: "Jan", small: "2027" },
+    stamp: { big: "WIP", small: "Launching Jan 2027" },
     shotsTitle: "A first look",
     shots: [
-      { src: "assets/img/manyme-become.jpg", cap: "Your selves, on stage", phone: true },
-      { src: "assets/img/manyme-qualities.jpg", cap: "Forge a self", phone: true },
-      { src: "assets/img/manyme-spirit.jpg", cap: "Its spirit animal", phone: true },
-      { src: "assets/img/manyme-story.jpg", cap: "My Story", phone: true },
+      { src: "assets/img/manyme-forge.jpg", cap: "Forge a self", phone: true },
+      { src: "assets/img/manyme-goals.jpg", cap: "Goals, bead by bead", phone: true },
+      { src: "assets/img/manyme-selves.jpg", cap: "All of me", phone: true },
     ],
     skills: ["Swift", "SwiftUI", "SceneKit", "Metal shaders", "Meshy", "SwiftData", "CloudKit", "AVFoundation"],
     desc: [

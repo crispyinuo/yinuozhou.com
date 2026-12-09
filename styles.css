@@ -720,6 +720,16 @@ section > .lede { display: none; }
 .rosette .r-big { font-size: 25px; letter-spacing: -0.02em; }
 .rosette .r-big.long { font-size: 16.5px; }
 .rosette .r-small { font-size: 8.6px; fill: var(--ink); }
+/* Work-in-progress rubber stamp */
+.stamp { display: block; width: 100%; height: auto; overflow: visible; transform: rotate(-12deg); opacity: 0.88; mix-blend-mode: multiply; }
+.work-meta > .stamp { position: absolute; top: 14px; right: 14px; width: 68px; transition: transform 0.45s var(--bounce); }
+.work:hover .work-meta > .stamp, .work:focus-visible .work-meta > .stamp { transform: rotate(-4deg) scale(1.08); }
+.stamp .ring { fill: none; stroke: var(--clay); stroke-width: 4; }
+.stamp .ring.thin { stroke-width: 1.6; stroke-dasharray: 2 2.6; }
+.stamp .band { fill: var(--clay); }
+.stamp text { text-anchor: middle; font-family: var(--font); font-weight: 900; text-transform: uppercase; }
+.stamp .s-big { font-size: 27px; letter-spacing: 0.12em; fill: #fffdf7; }
+.stamp .s-small { font-size: 11px; letter-spacing: 0.12em; fill: var(--clay); }
 .modal-body .kicker { padding-right: 12px; margin-right: 50px; }
 .modal-body .kicker a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .modal h3 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); font-weight: 900; line-height: 1.05; letter-spacing: -0.02em; margin: 0; }

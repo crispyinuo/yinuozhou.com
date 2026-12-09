@@ -100,12 +100,22 @@
       <text class="r-small" x="60" y="74">${esc(b.small)}</text>
     </svg>`;
   };
+  // A rubber stamp for work still in progress: inked double ring, big word, small line.
+  const stamp = (b) => `<svg class="stamp" viewBox="0 0 120 120" role="img" aria-label="${esc(`${b.big}: ${b.small}`)}">
+      <circle class="ring" cx="60" cy="60" r="54"/>
+      <circle class="ring thin" cx="60" cy="60" r="47"/>
+      <rect class="band" x="4" y="44" width="112" height="32" rx="3"/>
+      <text class="s-big" x="60" y="70">${esc(b.big)}</text>
+      <text class="s-small" x="60" y="33">${esc(b.small.split(" ")[0])}</text>
+      <text class="s-small" x="60" y="94">${esc(b.small.split(" ").slice(1).join(" "))}</text>
+    </svg>`;
+  const mark = (p) => (p.badge ? rosette(p.badge) : p.stamp ? stamp(p.stamp) : "");
   const P = window.PROJECTS;
   $("#works").innerHTML = P.map((p, i) => `
-    <button class="work${p.badge ? " has-badge" : ""}" data-i="${i}" aria-haspopup="dialog">
+    <button class="work${p.badge || p.stamp ? " has-badge" : ""}" data-i="${i}" aria-haspopup="dialog">
       <span class="work-img"><img src="${p.img}" alt="" loading="lazy" class="${p.fit === "contain" ? "contain" : ""}" /></span>
       <span class="work-meta">
-        ${p.badge ? rosette(p.badge) : ""}
+        ${mark(p)}
         <span class="work-fmt">${esc(p.format)}${p.event ? " · " + esc(p.event.label) : ""}</span>
         <span class="work-title">${esc(p.title)}</span>
         ${p.award ? `<span class="work-award">${esc(p.award.split("·")[0].replace(/^\S+\s/, "").trim())}</span>` : ""}
@@ -151,7 +161,7 @@
     else media = `<img src="${p.img}" alt="${esc(p.title)}" />`;
     openModal({
       media,
-      badge: p.badge ? rosette(p.badge) : "",
+      badge: mark(p),
       kicker: esc(p.format) + (p.event ? ` · <a href="${p.event.href}" target="_blank" rel="noopener">${esc(p.event.label)}</a>` : ""),
       title: p.title,
       feat: p.feat ? `with ${p.feat.join(", ")}` : "",
